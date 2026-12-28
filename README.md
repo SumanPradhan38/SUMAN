@@ -20,6 +20,30 @@
 - 📊 **Also exploring:** data analysis, visualisation, web and app development
 - 🤝 **Open to:** collaboration on projects and hackathons
 
+## ⚡ Quick Snapshot
+
+```yaml
+name: Suman Pradhan
+role: 1st year B.Tech AI/DS student
+college: Pillai University
+location: Navi Mumbai, India
+interests:
+  - Machine Learning & Deep Learning
+  - Data Analysis & Visualisation
+  - Generative AI & LLMs
+  - Web & App Development
+open_to: Collaboration on projects and hackathons
+```
+
+## 🔭 What Draws Me In
+
+| Area | Why it matters |
+| :--- | :--- |
+| 🧠 **Machine Learning** | Finding patterns in data to make predictions |
+| ✨ **Generative AI** | Creating text, images and code from prompts |
+| 📊 **Data Visualisation** | Turning numbers into clear stories |
+| 🌐 **Web & App Development** | Putting ideas in front of real users |
+
 ## 🧰 Tech Stack
 
 | Area | Technologies |
