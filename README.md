@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=220&section=header&text=Suman%20Pradhan&fontSize=55&fontColor=ffffff&desc=Teaching%20machines%20while%20I%27m%20still%20learning&descAlignY=55&descSize=18" width="100%" alt="Suman Pradhan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=DC2626&height=220&section=header&text=Suman%20Pradhan&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Teaching%20machines%20while%20I%27m%20still%20learning&descAlignY=56&descSize=18" width="100%" alt="Suman Pradhan" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pillai_University-1st_Year_B.Tech_AI%2FDS-0891B2?style=for-the-badge" alt="College" />
-  <img src="https://img.shields.io/badge/Navi_Mumbai-India-0891B2?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Pillai_University-1st_Year_B.Tech_AI%2FDS-DC2626?style=for-the-badge" alt="College" />
+  <img src="https://img.shields.io/badge/Navi_Mumbai-India-DC2626?style=for-the-badge" alt="Location" />
 </p>
 
 <p align="center">
-  <a href="mailto:sumanpradhann07@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:sumanpradhann07@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## 🪐 About Me
@@ -22,32 +22,32 @@
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-0891B2?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-0891B2?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-0891B2?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-0891B2?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0891B2?style=for-the-badge&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0891B2?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-DC2626?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-DC2626?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-DC2626?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-DC2626?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-DC2626?style=for-the-badge&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-DC2626?style=for-the-badge)
 
 **Frontend**
 
-![HTML](https://img.shields.io/badge/HTML-0891B2?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-0891B2?style=for-the-badge&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-0891B2?style=for-the-badge&logo=react&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-DC2626?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-DC2626?style=for-the-badge&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-DC2626?style=for-the-badge&logo=react&logoColor=white)
 
 **Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-0891B2?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0891B2?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0891B2?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-DC2626?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DC2626?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-DC2626?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-0891B2?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-0891B2?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0891B2?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-0891B2?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-0891B2?style=for-the-badge&logo=googlecolab&logoColor=white)
+![Git](https://img.shields.io/badge/Git-DC2626?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-DC2626?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-DC2626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-DC2626?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ## 🏆 Achievements
 
@@ -61,4 +61,4 @@
 
 <p align="center"><i>"Teaching machines while I'm still learning"</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0891B2&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=DC2626&height=120&section=footer" width="100%" alt="" />
